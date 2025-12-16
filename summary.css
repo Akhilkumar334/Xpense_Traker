@@ -1,0 +1,110 @@
+/* PAGE BACKGROUND */
+body {
+    background-color: #0d1512;
+    color: #eafff4;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* HEADING */
+h1, h2 {
+    text-align: center;
+    color: #2afc7a;
+    margin-bottom: 20px;
+}
+
+/* TOTALS GRID */
+.summary-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+/* TOTAL BOX */
+.summary-box {
+    background-color: #10221a;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid rgba(0,255,150,0.15);
+    text-align: center;
+}
+
+.summary-box h3 {
+    color: #9fffcf;
+    margin-bottom: 10px;
+}
+
+.summary-box p {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2afc7a;
+}
+
+/* CATEGORY SECTION */
+.category-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0 20px;
+}
+
+.category-box {
+    display: flex;
+    justify-content: space-between;
+    background-color: #122920;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid rgba(0,255,150,0.12);
+    font-size: 16px;
+}
+
+.category-box span:last-child {
+    color: #2afc7a;
+    font-weight: bold;
+}
+
+/* Back Button */
+.back-btn {
+    display: block;
+    margin: 30px auto;
+    width: fit-content;
+    padding: 10px 20px;
+    background-color: #2afc7a;
+    color: #062814;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.back-btn:hover {
+    background-color: #24d86a;
+}
+
+/* ------------------------------
+   SUMMARY MONTH FILTER
+--------------------------------*/
+
+#summary-month-filter {
+    display: block;
+    margin: 10px auto 25px;
+    padding: 8px 14px;
+
+    background-color: #10221a;
+    color: #eafff4;
+
+    border: 1px solid rgba(0, 255, 150, 0.25);
+    border-radius: 6px;
+
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+}
+
+#summary-month-filter:hover {
+    border-color: #2afc7a;
+}
+
+#summary-month-filter:focus {
+    box-shadow: 0 0 6px rgba(42, 252, 122, 0.5);
+}

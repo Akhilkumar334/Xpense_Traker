@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="page2.css">
+</head>
+
+<body>
+
+    <h1> Expense Dashboard</h1>
+    <a href="summary.html" class="summary-btn">View Summary</a>
+
+    <p> Here you can view and manage your expenses</p>
+
+    <div class="month-filter-container">
+    <select id="month-filter">
+    <option value="all">All Months</option>
+    <option value="0">January</option>
+    <option value="1">February</option>
+    <option value="2">March</option>
+    <option value="3">April</option>
+    <option value="4">May</option>
+    <option value="5">June</option>
+    <option value="6">July</option>
+    <option value="7">August</option>
+    <option value="8">September</option>
+    <option value="9">October</option>
+    <option value="10">November</option>
+    <option value="11">December</option>
+</select>
+</div>
+
+
+
+
+
+    <div class="expense-list"></div>
+    
+
+    <button class="add-btn">+</button>
+    <div class="overlay"></div>
+
+
+    <div class="add-form">
+        <button class="close-form">✖</button>
+
+        <h3>Add Expense</h3>
+
+       <input type="number" id="amount" placeholder="Amount" min="1" required >
+
+        <select id="category" required>
+            <option value="" disabled selected>Select Category</option>
+            <option>Food</option>
+            <option>Travel</option>
+            <option>Shopping</option>
+            <option>Bills</option>
+            <option>Other</option>
+        </select>
+
+        <div class="payment-type">
+            <label>Payment Type:</label>
+
+            <label class="radio-option">
+                <input type="radio" name="pay" value="cash"> Cash
+            </label>
+
+            <label class="radio-option">
+                <input type="radio" name="pay" value="online"> Online
+            </label>
+        </div>
+
+        <textarea id="desc" placeholder="Description (optional)"></textarea>
+
+        <button class="save-expense">Save Expense</button>
+    </div>
+    <a href="alert.html" class="alert-btn">Alert Settings</a>
+
+
+    
+        <script src="page2.js"></script>
+
+
+</body>
+
+</html>

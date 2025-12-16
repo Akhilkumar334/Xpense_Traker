@@ -1,0 +1,89 @@
+/* SIMPLE DARK + GREEN MONEY THEME */
+
+/* Entire page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0d1512; /* dark greenish black */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    color: white;
+}
+
+/* Main form container */
+form {
+    background-color: #0f1f18; /* deep green-ish card */
+    padding: 25px;
+    border-radius: 12px;
+    width: 400px;
+    box-shadow: 0px 0px 15px rgba(0, 255, 150, 0.1); /* soft green glow */
+    border: 1px solid rgba(0, 255, 150, 0.15);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #2afc7a; /* bright money green */
+}
+
+/* Sub text */
+p {
+    text-align: center;
+    color: #bbbbbb;
+    margin-bottom: 20px;
+}
+
+/* Input blocks */
+div {
+    margin-bottom: 15px;
+}
+
+/* Labels */
+label {
+    display: block;
+    font-size: 14px;
+    color: #d0ffd8;
+    margin-bottom: 5px;
+}
+
+/* Input fields */
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #1f3f32;
+    background-color: #122920; /* dark green */
+    color: #eafff1;
+}
+
+/* Placeholder color */
+input::placeholder {
+    color: #9bb5a4;
+}
+
+/* On focus */
+input:focus {
+    outline: none;
+    border-color: #29e37a;
+    box-shadow: 0px 0px 6px rgba(41, 227, 122, 0.4);
+}
+
+/* Submit Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #27cf6b;
+    color: #062814;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Hover effect */
+button:hover {
+    background-color: #1eb95d;
+}

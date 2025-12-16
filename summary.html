@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Summary</title>
+    <link rel="stylesheet" href="summary.css">
+</head>
+
+<body>
+
+
+
+    <h1>Expense Summary</h1>
+    
+    <select id="summary-month-filter">
+    <option value="all">All Months</option>
+    <option value="0">January</option>
+    <option value="1">February</option>
+    <option value="2">March</option>
+    <option value="3">April</option>
+    <option value="4">May</option>
+    <option value="5">June</option>
+    <option value="6">July</option>
+    <option value="7">August</option>
+    <option value="8">September</option>
+    <option value="9">October</option>
+    <option value="10">November</option>
+    <option value="11">December</option>
+</select>
+
+
+
+    <div class="summary-container">
+
+        <!-- TOTALS SECTION -->
+        <div class="summary-box">
+            <h3>Total Spent</h3>
+            <p id="total-spent">₹0</p>
+        </div>
+
+        <div class="summary-box">
+            <h3>Total Cash</h3>
+            <p id="total-cash">₹0</p>
+        </div>
+
+        <div class="summary-box">
+            <h3>Total Online</h3>
+            <p id="total-online">₹0</p>
+        </div>
+
+    </div>
+
+    <h2>Category Breakdown</h2>
+
+    <div class="category-container">
+
+        <div class="category-box">
+            <span>Food:</span> <span id="cat-food">₹0</span>
+        </div>
+
+        <div class="category-box">
+            <span>Travel:</span> <span id="cat-travel">₹0</span>
+        </div>
+
+        <div class="category-box">
+            <span>Shopping:</span> <span id="cat-shopping">₹0</span>
+        </div>
+
+        <div class="category-box">
+            <span>Bills:</span> <span id="cat-bills">₹0</span>
+        </div>
+
+        <div class="category-box">
+            <span>Other:</span> <span id="cat-other">₹0</span>
+        </div>
+
+    </div>
+
+    <a href="page2.html" class="back-btn">← Back to Dashboard</a>
+
+    <script src="js/storage.js"></script>
+    <script src="summary.js"></script>
+
+</body>
+
+</html>

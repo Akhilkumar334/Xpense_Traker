@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alert Settings</title>
+    <link rel="stylesheet" href="alert.css">
+</head>
+<body>
+
+    <h1>Spending Alert Settings</h1>
+    <p>Set your spending limits for cash and online payments.</p>
+
+    <div class="alert-container">
+
+        <!-- CASH ALERT -->
+        <div class="alert-box">
+            <h3>Cash Alert</h3>
+
+            <label>Limit Amount</label>
+            <input type="number" id="cash-limit" placeholder="Enter cash limit" min="0" step="1">
+
+            <label>Period</label>
+            <select id="cash-period">
+                <option value="daily">Daily</option>
+                <option value="monthly">Monthly</option>
+            </select>
+        </div>
+
+        <!-- ONLINE ALERT -->
+        <div class="alert-box">
+            <h3>Online Alert</h3>
+
+            <label>Limit Amount</label>
+            <input type="number" id="online-limit" placeholder="Enter online limit">
+
+            <label>Period</label>
+            <select id="online-period">
+                <option value="daily">Daily</option>
+                <option value="monthly">Monthly</option>
+            </select>
+        </div>
+
+        <button id="save-alerts">Save Alerts</button>
+
+        <a href="page2.html" class="back-link">← Back to Dashboard</a>
+
+    </div>
+
+    <!-- JS will be added later -->
+    <script src="alert.js"></script>
+
+</body>
+</html>

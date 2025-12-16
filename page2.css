@@ -1,0 +1,309 @@
+/* ------------------------------
+   DASHBOARD PAGE STYLING
+--------------------------------*/
+
+/* Page background */
+body {
+    background-color: #0d1512;   /* dark black-green */
+    color: #eafff4;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Page heading */
+h1 {
+    color: #2afc7a;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+p {
+    text-align: center;
+    color: #b7ccb7;
+    margin-bottom: 20px;
+}
+
+/* Expense list container */
+.expense-list {
+    margin-top: 20px;
+}
+
+/* Expense cards (when added later) */
+.expense-item {
+    background: #10221a;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    border: 1px solid rgba(0,255,150,0.15);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.expense-item:hover {
+    background: #123125;
+}
+
+.expense-amount {
+    font-size: 18px;
+    color: #2afc7a;
+}
+
+.expense-category {
+    color: #a5c3a5;
+    font-size: 14px;
+}
+
+.expense-date {
+    color: #6e8a6f;
+    font-size: 12px;
+}
+
+
+/* Floating add button */
+.add-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #2afc7a;
+    color: #062814;
+    border: none;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    font-size: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0px 0px 20px rgba(0,255,100,0.3);
+}
+
+.add-btn:hover {
+    background-color: #24d86a;
+}
+/* Overlay background */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55); /* dim effect */
+    backdrop-filter: blur(2px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+/* When active */
+.overlay.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+
+
+/* ------------------------------
+   ADD EXPENSE POPUP (Genie Effect)
+--------------------------------*/
+
+/* Hidden state */
+.add-form {
+    position: fixed;
+    bottom: 90px;
+    right: 25px;
+    width: 380px;
+    background: #0f1f18;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid rgba(0,255,150,0.15);
+    box-shadow: 0px 0px 15px rgba(0,255,150,0.1);
+
+    opacity: 0;
+    transform: scale(0.7);
+    pointer-events: none;
+    transition: all 0.25s ease-out;
+}
+
+/* Visible (popup open) */
+.add-form.show {
+    opacity: 1;
+    transform: scale(1);
+    pointer-events: auto;
+}
+
+.add-form h3 {
+    margin-bottom: 15px;
+    text-align: center;
+    color: #2afc7a;
+}
+
+/* Form fields */
+.add-form input,
+.add-form select,
+.add-form textarea {
+    width: 100%;
+    padding: 10px;
+    background-color: #122920;
+    border: 1px solid #1f3f32;
+    border-radius: 6px;
+    color: #eafff4;
+    margin-bottom: 12px;
+}
+
+.add-form textarea {
+    height: 60px;
+}
+
+.close-form {
+    background: none;
+    border: none;
+    color: #2afc7a;
+    font-size: 22px;
+    cursor: pointer;
+    float: right;
+    margin-bottom: 10px;
+}
+/* Payment Type (vertical layout) */
+.payment-type {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 12px;
+    color: #eafff4;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Save button */
+.save-expense {
+    width: 100%;
+    padding: 12px;
+    background-color: #2afc7a;
+    border: none;
+    font-size: 16px;
+    color: #062814;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.save-expense:hover {
+    background-color: #24d86a;
+}
+
+/* edit delete btn */
+
+.actions {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+
+}
+
+.edit-btn,
+.delete-btn {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    border: 1px solid #2afc7a;
+    background-color: transparent;
+    color: #2afc7a;
+    transition: 0.2s ease;
+}
+
+/* Hover effects */
+.edit-btn:hover,
+.delete-btn:hover {
+    background-color: #2afc7a;
+    color: #062814;
+}
+
+/* Delete button red tint */
+.delete-btn {
+    border-color: #ff5b5b;
+    color: #ff5b5b;
+}
+
+.delete-btn:hover {
+    background-color: #ff5b5b;
+    color: #fff;
+}
+
+.summary-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #2afc7a;
+    color: #062814;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+    margin: 10px auto;
+    text-align: center;
+    transition: 0.2s ease;
+}
+
+.summary-btn:hover {
+    background-color: #24d86a;
+}
+
+/* ------------------------------
+   MONTH FILTER DROPDOWN
+--------------------------------*/
+
+.month-filter-container {
+    display: flex;
+    justify-content: right;
+    margin: 15px 0 25px;
+}
+
+#month-filter {
+    background-color: #10221a;
+    color: #eafff4;
+    border: 1px solid rgba(0,255,150,0.25);
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-size: 15px;
+    cursor: pointer;
+    outline: none;
+}
+
+#month-filter:hover {
+    border-color: #2afc7a;
+}
+
+#month-filter:focus {
+    box-shadow: 0 0 6px rgba(42, 252, 122, 0.6);
+}
+
+.alert-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: transparent;
+    color: #2afc7a;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+    border: 1px solid #2afc7a;
+    margin: 10px auto;
+    text-align: center;
+    transition: 0.2s ease;
+}
+
+.alert-btn:hover {
+    background-color: #2afc7a;
+    color: #062814;
+}
+.danger-expense {
+    border: 1px solid #ff4d4d;
+    background-color: rgba(255, 77, 77, 0.12);
+}
+
+.danger-expense .expense-amount {
+    color: #ff4d4d;
+    font-weight: bold;
+}
